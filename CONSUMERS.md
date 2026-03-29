@@ -29,8 +29,10 @@
 在任意 Markdown 中写死 Raw 链接，例如：
 
 ```markdown
-[标准软件开发流程](https://raw.githubusercontent.com/<用户>/<仓库>/main/framework/standard-software-development-workflow.md)
+[标准软件开发流程](https://raw.githubusercontent.com/Kaine665/Standard-Software-Develop-Workflow/main/framework/standard-software-development-workflow.md)
 ```
+
+仓库首页：<https://github.com/Kaine665/Standard-Software-Develop-Workflow>
 
 注意：Raw 为纯文本，无 GitHub 渲染导航；适合「单一真源」引用。
 
@@ -39,7 +41,7 @@
 在应用仓库根目录：
 
 ```bash
-git submodule add https://github.com/<用户>/software-dev-methodology.git docs/methodology
+git submodule add https://github.com/Kaine665/Standard-Software-Develop-Workflow.git docs/methodology
 ```
 
 随后应用内链接改为 `docs/methodology/framework/...`。

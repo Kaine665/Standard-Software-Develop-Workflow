@@ -5,17 +5,16 @@
 
 ---
 
-## 在线引用（你建好 GitHub 后替换占位）
+## 在线引用（GitHub）
 
-将下面占位换成你的仓库（示例）：
+| 用途 | URL |
+|------|-----|
+| 仓库首页 | [https://github.com/Kaine665/Standard-Software-Develop-Workflow](https://github.com/Kaine665/Standard-Software-Develop-Workflow) |
+| 流程正文（Raw，适合脚本或单链） | [standard-software-development-workflow.md（raw）](https://raw.githubusercontent.com/Kaine665/Standard-Software-Develop-Workflow/main/framework/standard-software-development-workflow.md) |
+| 工具索引 | [tools/README.md](https://github.com/Kaine665/Standard-Software-Develop-Workflow/blob/main/tools/README.md) |
 
-| 用途 | URL 模板 |
-|------|----------|
-| 仓库首页 | `https://github.com/<你的用户或组织>/software-dev-methodology` |
-| 流程正文（Raw，适合脚本或单链） | `https://raw.githubusercontent.com/<用户>/<仓库>/main/framework/standard-software-development-workflow.md` |
-| 工具索引 | `https://github.com/<用户>/<仓库>/blob/main/tools/README.md` |
-
-本地克隆推远程示例见 **[PUBLISH.md](./PUBLISH.md)**。
+克隆：`git clone https://github.com/Kaine665/Standard-Software-Develop-Workflow.git`  
+首次推送说明见 **[PUBLISH.md](./PUBLISH.md)**。
 
 ---
 

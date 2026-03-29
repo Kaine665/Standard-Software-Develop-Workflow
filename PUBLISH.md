@@ -2,7 +2,7 @@
 
 ## 1. 在 GitHub 新建空仓库
 
-例如仓库名：`software-dev-methodology`，**不要**勾选自动添加 README（本目录已有文件）。
+远程仓库：**[Kaine665/Standard-Software-Develop-Workflow](https://github.com/Kaine665/Standard-Software-Develop-Workflow)**。新建空库时不要勾选自动添加 README（若本地已有完整目录）。
 
 ## 2. 本地首次推送
 
@@ -13,7 +13,7 @@ git init
 git add .
 git commit -m "docs: initial methodology package (5 phases + tools)"
 git branch -M main
-git remote add origin https://github.com/<你的用户>/software-dev-methodology.git
+git remote add origin https://github.com/Kaine665/Standard-Software-Develop-Workflow.git
 git push -u origin main
 ```
 
