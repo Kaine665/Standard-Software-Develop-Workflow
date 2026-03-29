@@ -13,8 +13,10 @@
 
 ## little-gold-teacher / Gold Teacher
 
-- **相对路径**（从 `gold-teacher/README.md`）：`../software-dev-methodology/`  
-- **相对路径**（从 `gold-teacher/docs/standard-software-development/`）：`../../../../software-dev-methodology/`（若 `gold-teacher` 在 `little-gold-teacher` 下一层，请数清 `..`；以你机器为准）  
+- **相对路径**（从 `gold-teacher/README.md`）：`../../software-dev-methodology/`（先到 `little-gold-teacher` 的父目录 `02-Experiments`）  
+- **相对路径**（从 `gold-teacher/docs/` 下某文件）：`../../../software-dev-methodology/`  
+- **相对路径**（从 `gold-teacher/docs/standard-software-development/`）：`../../../../software-dev-methodology/`  
+- **相对路径**（从 `gold-teacher/docs/standard-software-development/gold-teacher/`）：`../../../../../software-dev-methodology/`  
 - 项目内只保留 **落地页**（各阶段链到本仓库文档）与 **DIVERGENCE**（项目与通用框架的差异），不复制 `framework/` 全文。
 
 ## project-pilot
